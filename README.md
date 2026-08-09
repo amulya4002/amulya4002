@@ -1,4 +1,11 @@
-### 🛠️ Languages and Tools
+# Hi 👋 I'm Amulya
+
+### About Me
+- 💻 Software Developer passionate about building practical and user-friendly applications.
+- 🌱 Currently improving my skills in Python, Java, Django, React, and Web Development.
+- 🚀 Interested in Software Development, Full-Stack Development, and problem solving.
+- 🎯 Always learning new technologies and working on real-world projects.
+
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
