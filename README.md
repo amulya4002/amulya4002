@@ -2,7 +2,7 @@
 
 ### About Me
 - 💻 Software Developer passionate about building practical and user-friendly applications.
-- 🌱 Currently improving my skills in Python, Java, Django, React, and Web Development.
+- 🌱 Currently improving my skills in Python, Java, Django, and Web Development.
 - 🚀 Interested in Software Development, Full-Stack Development, and problem solving.
 - 🎯 Always learning new technologies and working on real-world projects.
 
